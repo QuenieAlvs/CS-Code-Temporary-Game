@@ -1,0 +1,37 @@
+body {
+    background-image: url(/Users/queinie/Desktop/HistoricalCityScene_GoldenAgeofPiracyErawithPirateFlags.jpg);
+    background-size: cover;
+    
+    background-repeat: no-repeat;
+}
+
+a {
+    background-color: aquamarine;
+    border-radius: 5px;
+    padding: 20px;
+    text-decoration: none;
+    position:absolute;
+    top: 400px;
+    right: 700px;    
+    border-style: double;
+    
+}
+
+a:hover {
+    background-color: brown;
+    color: blanchedalmond;
+    transition: 0.4s;
+}
+
+header {
+    border-radius: 50px;
+    background-color: gold;
+    color: black;
+    font-size: 10rem;
+    position: absolute;
+    right: 450px;
+    top: 100px;
+}
+
+
+
